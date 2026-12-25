@@ -178,7 +178,7 @@ function Rect({ rotation = 0, origin = "0,0", ...props }: React.SVGProps<SVGRect
 export function Feature({ id }: {
     id: number;
 }) {
-    const root = useRef<HTMLDivElement>(null), start = useRef({ x: 0, y: 0, v: 0 });
+    const root = useRef<HTMLDivElement>(null), start = useRef({ x: 0, y: 0, v: 0, opt: 0 });
     const [night, theme] = useState(false), [reduced, reduce] = useState(true);
     useEffect(() => {
         const m = matchMedia('(prefers-reduced-motion: reduce)'), d = matchMedia('(prefers-color-scheme: dark)');
@@ -265,7 +265,7 @@ export function Feature({ id }: {
         const x = (e.clientX - rect.left) * 340 / rect.width, y = (e.clientY - rect.top) * 248 / rect.height;
         if (stage === 'down') {
             target.setPointerCapture(e.pointerId);
-            start.current = { x, y, v };
+            start.current = { x, y, v, opt };
             drag(true);
             point(x, y);
             return;
@@ -289,7 +289,7 @@ export function Feature({ id }: {
     <style>{`
 .ttSignature{container-type:inline-size;width:100%;max-width:1080px;margin:auto;text-align:left;background:var(--background,var(--paper));color:var(--foreground,var(--fg));font:inherit;line-height:1.3;border-radius:var(--radius,22px);overflow:hidden}
 .ttSignature *{box-sizing:border-box}.ttSignature .fgFrame{display:grid;align-items:center;gap:18px;padding:clamp(14px,4cqw,30px)}
-.ttSignature .fgStack{display:grid;gap:12px;min-width:0}.ttSignature .fgOver{color:var(--accent);letter-spacing:1.6px;text-transform:uppercase;font-weight:700;font-size:11px}
+.ttSignature .fgStack{display:grid;gap:12px;min-width:0}.ttSignature .fgOver{color:var(--primary,var(--accent));letter-spacing:1.6px;text-transform:uppercase;font-weight:700;font-size:11px}
 .ttSignature .fgTitle{font-size:clamp(25px,7cqw,37px);letter-spacing:-.04em;line-height:1.12;font-weight:650}
 .ttSignature .fgArt{border-radius:18px;aspect-ratio:340/248;width:100%;overflow:hidden;touch-action:none;user-select:none;cursor:grab}
 .ttSignature .fgArt svg{display:block;width:100%;height:100%;pointer-events:none}
@@ -297,17 +297,23 @@ export function Feature({ id }: {
 .ttSignature .fgRow strong{flex:1;min-width:86px;text-align:center;font-size:17px;letter-spacing:-.03em}
 .ttSignature button{flex:1 0 auto;display:block;font:inherit;font-size:14px;font-weight:600;cursor:pointer;border:1px solid var(--border,var(--edge));padding:10px 12px;border-radius:var(--radius,15px);background:transparent;color:inherit;min-height:44px;min-width:44px}
 .ttSignature button[aria-pressed=true],.ttSignature button.fgAction{background:var(--primary,var(--accent));color:var(--primary-foreground,var(--contrast));border-color:transparent}
-.ttSignature button:disabled{opacity:.48;cursor:default}.ttSignature button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ttSignature button:disabled{opacity:.48;cursor:default}.ttSignature button:focus-visible{outline:3px solid var(--primary,var(--accent));outline-offset:2px}
 .ttSignature .fgHint{font-size:14px;color:var(--muted-foreground,var(--mut))}.ttSignature .fgStatus{font-size:22px;font-weight:650;letter-spacing:-.03em}.ttSignature .fgRow button[aria-label]{flex:0 0 auto}
 @container(min-width:640px){.ttSignature .fgFrame{grid-template-columns:1fr 1fr;gap:32px}}
 @media(prefers-reduced-motion:no-preference){.ttSignature button{transition:transform .18s}.ttSignature button:active{transform:scale(.96)}.ttSignature .fgStack{animation:fgPop .32s ease-out}@keyframes fgPop{from{transform:translateY(9px);opacity:.2}}}
 `}</style>
-    <div className="fgFrame" style={{ background: dim ? paper : undefined, color: dim ? ink : undefined }}>
+    <div className="fgFrame">
     <div className="fgStack"><div className="fgOver">{category}</div><div className="fgTitle" style={{ fontFamily: "Georgia,serif", fontWeight: 400 }}>{title}</div>
-    <div className="fgArt" style={{ background: bg, cursor: phase ? 'default' : dragging ? 'grabbing' : 'grab' }} aria-hidden="true" onPointerDown={e => pointer(e, 'down')} onPointerMove={e => pointer(e, 'move')} onPointerUp={e => pointer(e, 'up')} onPointerCancel={() => { drag(false); update(start.current.v); }}>
+    <div className="fgArt" style={{ background: bg, cursor: phase ? 'default' : dragging ? 'grabbing' : 'grab' }} aria-hidden="true" onPointerDown={e => pointer(e, 'down')} onPointerMove={e => pointer(e, 'move')} onPointerUp={e => pointer(e, 'up')} onPointerCancel={() => {
+            drag(false);
+            if (!phase) {
+                update(start.current.v);
+                choose(start.current.opt);
+            }
+        }}>
     <Scene id={id} v={v} opt={opt} phase={phase} playing={playing} motion={!reduced}/></div></div>
     <div key={phase} className="fgStack" aria-live="polite">
-        {phase ? <><div className="fgStatus">{phase === 1 ? request + "?" : saved}</div><Decision {...{ id, v, opt, done: phase === 2, ink, muted, accent: fill, edge: border }}/>{phase === 2 && <div className="fgHint">Sample only. No external changes.</div>}</> : <>
+        {phase ? <><div className="fgStatus">{phase === 1 ? ("Review your seat") : saved}</div><Decision {...{ id, v, opt, done: phase === 2, ink: "var(--foreground,var(--fg))", muted: "var(--muted-foreground,var(--mut))", accent: "var(--primary,var(--accent))", edge: "var(--border,var(--edge))" }}/>{phase === 2 && <div className="fgHint">Sample only. No external changes.</div>}</> : <>
         <div className="fgHint">{"Tap a seat. Dim seats are taken."}</div>
         <div className="fgRow">{!preset && btn("−", () => update(v - unit), undefined, v === 0, "Decrease " + category)}<strong>{label}</strong>{!preset && btn("+", () => update(v + unit), undefined, v === max, "Increase " + category)}</div>
         <div className="fgHint" style={{ textAlign: "center" }}>{note}</div>
