@@ -1,24 +1,37 @@
 # Taptrace Components
 
-Explore [the interactive library](https://taptrace.dev/components#all) or start with [the introduction](https://taptrace.dev/components#introduction).
+Free React components for Next.js and the web, with Expo versions for many of them.
 
-## Try a component
+[Try them all in the browser](https://taptrace.dev/components#all) · [Introduction](https://taptrace.dev/components#introduction)
 
-Drag the divider in [Compare colour grades](https://taptrace.dev/components#signature-grade). Check that moving it leaves the filter strength unchanged.
+| Framework | What you get |
+| --- | --- |
+| **Next.js** | All 264 web components. Each file starts with `"use client"`, so you can import it into an App Router page. |
+| **React** | The same 264 components, for any React project set up for shadcn/ui. |
+| **Expo and React Native** | 120 native versions in [`expo/`](expo). |
+| **Vue 3** | [Six interactive previews](https://taptrace.dev/vue). The Vue source isn't available yet. |
 
-Install the web version in a shadcn project.
+## Add one to Next.js or React
+
+Run this in a project configured for [shadcn/ui](https://ui.shadcn.com/docs/installation).
 
 ```sh
 npx shadcn@latest add https://taptrace.dev/r/tt-signature-grade.json
 ```
 
-For React Native, copy the [Expo source](expo/expo-signature-grade.tsx) into your app and install the dependencies it imports. The browser preview shows the web implementation.
+This adds [Compare colour grades](https://taptrace.dev/components#signature-grade), a photo comparison with a draggable divider. For another component, open it in the library and copy its command, or copy the file from [`web/`](web).
 
-These examples use sample data. Connect your own APIs and verify the final state before shipping. Connected project exports are separate from this collection.
+## Add one to Expo
+
+Copy the [Expo source](expo/expo-signature-grade.tsx) into your app and install the packages it imports. The browser preview shows the web version.
+
+## Before you ship
+
+The examples use sample data. Connect your own APIs and check the final state in your app.
 
 ## Library
 
-| Interactive example | Web | Native |
+| Interactive example | React and Next.js | Expo |
 | --- | --- | --- |
 | [AI chat](https://taptrace.dev/components#chat) | [React](web/tt-chat.tsx) | — |
 | [Action fan](https://taptrace.dev/components#quick-fan) | [React](web/tt-quick-fan.tsx) | [Expo](expo/expo-quick-fan.tsx) |
