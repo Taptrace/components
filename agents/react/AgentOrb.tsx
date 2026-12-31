@@ -4,7 +4,7 @@ import { useEffect, useRef, type CSSProperties } from "react";
 // ── engine ──
 export type OrbState = "idle" | "listening" | "thinking" | "working" | "asking" | "done";
 export type OrbColors = { deep: string; main: string; light: string; tint: string; ask: string };
-export const orbColors: OrbColors = { deep: "#1226b8", main: "#3048ed", light: "#a9c6ff", tint: "#cdbdff", ask: "#ff9d5c" };
+export const orbColors: OrbColors = { deep: "#0a3cb4", main: "#2362f6", light: "#a6cdff", tint: "#bfeaff", ask: "#ff9d5c" };
 
 // speed, fold, swirl, wobble, ask, glow
 const moods: Record<OrbState, number[]> = {

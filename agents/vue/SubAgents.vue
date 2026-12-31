@@ -1,7 +1,7 @@
 <script lang="ts">
 export type SubTask = { id: string; label: string; status: "waiting" | "running" | "done" };
 export type SubAgentColors = { deep: string; main: string; light: string; tint: string };
-export const subAgentColors: SubAgentColors = { deep: "#1226b8", main: "#3048ed", light: "#a9c6ff", tint: "#cdbdff" };
+export const subAgentColors: SubAgentColors = { deep: "#0a3cb4", main: "#2362f6", light: "#a6cdff", tint: "#bfeaff" };
 export const MAX_TASKS = 6;
 
 const vertex = "attribute vec2 a;varying vec2 v;void main(){v=a;gl_Position=vec4(a,0.,1.);}";

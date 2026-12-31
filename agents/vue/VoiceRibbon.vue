@@ -1,6 +1,6 @@
 <script lang="ts">
 export type RibbonColors = { from: string; middle: string; to: string };
-export const ribbonColors: RibbonColors = { from: "#3048ed", middle: "#7fa6ff", to: "#b9a4ff" };
+export const ribbonColors: RibbonColors = { from: "#2362f6", middle: "#6aa8ff", to: "#8fdcff" };
 const THREADS = 34;
 
 /** `read` returns the current volume from 0 to 1. It is called once per frame. */

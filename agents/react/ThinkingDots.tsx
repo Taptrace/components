@@ -37,7 +37,7 @@ function mask(shape: DotShape) {
   return (masks[shape] = Array.from({ length: SIDE * SIDE }, (_, i) => data[i * 4 + 3] / 255));
 }
 
-export function createDots(canvas: HTMLCanvasElement, accent = "#3048ed") {
+export function createDots(canvas: HTMLCanvasElement, accent = "#2362f6") {
   const ctx = canvas.getContext("2d")!;
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const value = new Float32Array(SIDE * SIDE);
@@ -100,7 +100,7 @@ const words: Record<DotShape, string> = {
   think: "Thinking", search: "Searching", read: "Reading", write: "Writing", code: "Writing code", check: "Done",
 };
 
-export default function ThinkingDots({ shape = "think", size = 120, accent = "#3048ed", label }: {
+export default function ThinkingDots({ shape = "think", size = 120, accent = "#2362f6", label }: {
   shape?: DotShape;
   size?: number;
   accent?: string;

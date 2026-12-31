@@ -8,10 +8,10 @@ export const holdStyles = `
 .ttHoldRow{display:flex;gap:8px;margin-top:18px}
 .ttHold button{all:unset;white-space:nowrap;box-sizing:border-box;position:relative;display:flex;align-items:center;justify-content:center;min-height:50px;padding:0 18px;border-radius:15px;cursor:pointer;font-weight:560;text-align:center;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation;transition:transform .2s,background .3s}
 .ttHold button[hidden]{display:none}
-.ttHold button:focus-visible{outline:2px solid var(--primary,#3048ed);outline-offset:3px}
+.ttHold button:focus-visible{outline:2px solid var(--primary,#2362f6);outline-offset:3px}
 .ttHold .ttHoldNo{background:color-mix(in srgb,currentColor 6%,transparent)}
-.ttHold .ttHoldYes{flex:1;overflow:hidden;isolation:isolate;background:color-mix(in srgb,var(--primary,#3048ed) 13%,transparent);transform:scale(calc(1 - var(--p)*.022))}
-.ttHoldYes i{position:absolute;inset:-1px;z-index:-1;border-radius:inherit;background:linear-gradient(90deg,var(--primary,#3048ed) 60%,#7ea0ff);clip-path:inset(0 calc(100% - var(--p)*100%) 0 0 round 15px)}
+.ttHold .ttHoldYes{flex:1;overflow:hidden;isolation:isolate;background:color-mix(in srgb,var(--primary,#2362f6) 13%,transparent);transform:scale(calc(1 - var(--p)*.022))}
+.ttHoldYes i{position:absolute;inset:-1px;z-index:-1;border-radius:inherit;background:linear-gradient(90deg,var(--primary,#2362f6) 60%,#7ea0ff);clip-path:inset(0 calc(100% - var(--p)*100%) 0 0 round 15px)}
 .ttHoldYes b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:inherit;color:var(--primary-foreground,#fff);clip-path:inset(0 calc(100% - var(--p)*100%) 0 0)}
 .ttHoldYes svg{width:17px;height:17px;stroke-dasharray:18;animation:ttMark .4s ease-out backwards}
 .ttHold output{display:block;min-height:20px;margin-top:10px;font-size:13.5px;color:color-mix(in srgb,currentColor 66%,transparent)}

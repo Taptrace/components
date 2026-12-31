@@ -34,10 +34,10 @@ const words = (thought: string) => thought.split(/(?<=\s)/);
 <style>
 .ttReason{font:400 15px/1.55 "Inter Variable",Inter,system-ui,sans-serif;letter-spacing:-.012em;color:var(--foreground,var(--ink,#15171c));text-align:left}
 .ttReason button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:9px;min-height:44px;cursor:pointer;font-weight:550;border-radius:8px}
-.ttReason button:focus-visible{outline:2px solid var(--primary,#3048ed);outline-offset:3px}
+.ttReason button:focus-visible{outline:2px solid var(--primary,#2362f6);outline-offset:3px}
 .ttReason button svg{width:15px;height:15px;transition:transform .3s}
 .ttReason button[aria-expanded=true] svg{transform:rotate(90deg)}
-.ttReasonNow{display:flex;align-items:center;min-height:44px;font-weight:550;width:fit-content;color:transparent;background:linear-gradient(100deg,var(--foreground,var(--ink,#15171c)) 32%,var(--primary,#3048ed) 44%,#a9c0ff 50%,var(--primary,#3048ed) 56%,var(--foreground,var(--ink,#15171c)) 68%) 100% 0/280% 100%;-webkit-background-clip:text;background-clip:text;animation:ttSweep 2.3s linear infinite}
+.ttReasonNow{display:flex;align-items:center;min-height:44px;font-weight:550;width:fit-content;color:transparent;background:linear-gradient(100deg,var(--foreground,var(--ink,#15171c)) 32%,var(--primary,#2362f6) 44%,#a9c0ff 50%,var(--primary,#2362f6) 56%,var(--foreground,var(--ink,#15171c)) 68%) 100% 0/280% 100%;-webkit-background-clip:text;background-clip:text;animation:ttSweep 2.3s linear infinite}
 .ttReasonView{display:grid;grid-template-rows:1fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1),opacity .35s}
 .ttReasonView[data-open=false]{grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1),opacity .3s,visibility 0s .5s}
 .ttReasonView>div{min-height:0;overflow:hidden}

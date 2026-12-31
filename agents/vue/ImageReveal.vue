@@ -10,8 +10,8 @@ void main(){
   vec2 a=vec2(res.x/res.y,1.),q=v*a;
   vec2 w=q*1.5+vec2(cloud(q*1.3+t*.16),cloud(q*1.3-t*.13+5.))*1.5;
   float m=cloud(w+t*.07),n=cloud(w*1.3-t*.09+9.);
-  vec3 haze=mix(vec3(.19,.28,.93),vec3(.62,.77,1.),smoothstep(.25,.7,m));
-  haze=mix(haze,vec3(.8,.72,1.),smoothstep(.45,.8,n));
+  vec3 haze=mix(vec3(.14,.38,.96),vec3(.62,.77,1.),smoothstep(.25,.7,m));
+  haze=mix(haze,vec3(.74,.92,1.),smoothstep(.45,.8,n));
   haze=mix(haze,vec3(1.),smoothstep(.5,.85,m*n*2.1)*.8);
   // The picture first shows as soft blocks of colour, then sharpens along the clouds.
   float open=smoothstep(0.,1.,clamp((p*1.55-m*.55)/1.,0.,1.));
@@ -47,7 +47,7 @@ export function createReveal(canvas: HTMLCanvasElement) {
   gl.enableVertexAttribArray(spot);
   gl.vertexAttribPointer(spot, 2, gl.FLOAT, false, 0, 0);
   gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
-  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, 1, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array([190, 205, 255]));
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, 1, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array([190, 215, 255]));
   for (const [key, value] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]])
     gl.texParameteri(gl.TEXTURE_2D, key, value);
   const at = Object.fromEntries(["t", "p", "ready", "res", "fit"].map((name) => [name, gl.getUniformLocation(program, name)]));
