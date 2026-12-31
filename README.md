@@ -1,6 +1,6 @@
 # Taptrace Components
 
-Free React components for Next.js and the web, with Expo versions for many of them.
+Free components for Next.js and React, with Expo versions for many of them and Vue versions of the agent components.
 
 [Try them all in the browser](https://taptrace.dev/components#all) · [Introduction](https://taptrace.dev/components#introduction)
 
@@ -9,7 +9,28 @@ Free React components for Next.js and the web, with Expo versions for many of th
 | **Next.js** | All 264 web components. Each file starts with `"use client"`, so you can import it into an App Router page. |
 | **React** | The same 264 components, for any React project set up for shadcn/ui. |
 | **Expo and React Native** | 120 native versions in [`expo/`](expo). |
-| **Vue 3** | [Six interactive previews](https://taptrace.dev/vue). The Vue source isn't available yet. |
+| **Vue 3** | Eight agent components in [`agents/vue/`](agents/vue). |
+
+## Agent components
+
+[Try them live](https://taptrace.dev/components/agents). Each one is a single file with no extra packages, and stays still for people who ask for less motion.
+
+| Component | What it does | React and Next.js | Vue 3 |
+| --- | --- | --- | --- |
+| [Agent orb](https://taptrace.dev/components/agents#agent-orb) | Six states, each with its own movement. It turns warm when it needs an answer. | [React](agents/react/AgentOrb.tsx) | [Vue](agents/vue/AgentOrb.vue) |
+| [Voice ribbon](https://taptrace.dev/components/agents#voice-ribbon) | Silk threads that follow a voice. | [React](agents/react/VoiceRibbon.tsx) | [Vue](agents/vue/VoiceRibbon.vue) |
+| [Thinking dots](https://taptrace.dev/components/agents#thinking-dots) | Dots that show what the agent is doing. | [React](agents/react/ThinkingDots.tsx) | [Vue](agents/vue/ThinkingDots.vue) |
+| [Reasoning trace](https://taptrace.dev/components/agents#reasoning-trace) | Thoughts arrive, then fold into one line. | [React](agents/react/ReasoningTrace.tsx) | [Vue](agents/vue/ReasoningTrace.vue) |
+| [Hold to approve](https://taptrace.dev/components/agents#hold-to-approve) | A deliberate yes before anything happens. | [React](agents/react/HoldToApprove.tsx) | [Vue](agents/vue/HoldToApprove.vue) |
+| [Image reveal](https://taptrace.dev/components/agents#image-reveal) | Colour clouds settle into the finished picture. | [React](agents/react/ImageReveal.tsx) | [Vue](agents/vue/ImageReveal.vue) |
+| [Sub-agents](https://taptrace.dev/components/agents#sub-agents) | The orb splits for each task, then takes the results back. | [React](agents/react/SubAgents.tsx) | [Vue](agents/vue/SubAgents.vue) |
+| [Prompt glow](https://taptrace.dev/components/agents#prompt-glow) | Light travels around the box while the agent works. | [React](agents/react/PromptGlow.tsx) | [Vue](agents/vue/PromptGlow.vue) |
+
+```sh
+npx shadcn@latest add https://taptrace.dev/r/tt-agent-orb.json
+```
+
+For Vue, copy the `.vue` file into your app and import it.
 
 ## Add one to Next.js or React
 
