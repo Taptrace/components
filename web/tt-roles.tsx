@@ -228,7 +228,7 @@ export default function Roles({
               <span
                 className="ttteamAvatar"
                 aria-hidden
-                style={{ background: ["#d7ebe4", "#f7e4c8", "#e2dff4"][i % 3] }}
+                style={{ background: ["#d7ebe4", "#f7e4c8", "#dae2ee"][i % 3] }}
               >
                 {m.name
                   .split(" ")

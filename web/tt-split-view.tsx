@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState,useRef,type ReactNode} from 'react'
 
-const entries:Record<string,string[]> = {"split-view":["Split pane","List view","Reading pane open","Open message","Back","","","#8241b8"]}
+const entries:Record<string,string[]> = {"split-view":["Split pane","List view","Reading pane open","Open message","Back","","","#0a769f"]}
 function paint(id:string,p:number,accent:string,denied:boolean){
 const ink='#172037',muted='#566278',paper='#ffffff',soft='#dfe5ef'
 const nodes:ReactNode[]=[]

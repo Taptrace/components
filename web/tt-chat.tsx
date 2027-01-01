@@ -264,7 +264,7 @@ export default function Chat({
         }
         .ttmuse [role="status"]:not(:empty) {
           padding: 6px 4% 12px;
-          color: var(--muted-foreground, #5a4961);
+          color: var(--muted-foreground, #474f5e);
         }
         @media (prefers-reduced-motion: no-preference) {
           .ttmuse .bloom {

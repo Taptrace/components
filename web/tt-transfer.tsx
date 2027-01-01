@@ -175,8 +175,8 @@ export default function Transfer({
   color: var(--foreground, #185347);
 }
 .ttsend .tsrecipient:nth-child(3n) .tsinitials {
-  background: var(--muted, #e4dffb);
-  color: var(--foreground, #4e4094);
+  background: var(--muted, #d8e3f3);
+  color: var(--foreground, #1b4c92);
 }
 .ttsend .tsmoney {
   display: flex;

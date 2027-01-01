@@ -164,7 +164,7 @@ export default function Sidebar({
   );
 }
 const styles = `
-.ttside{container-type:inline-size;overflow:hidden;border:1px solid var(--border, #e1e2e5);border-radius:var(--radius, 16px);background:var(--card, white);box-shadow:0 12px 30px -20px #15173030;color:var(--card-foreground, #222325);font:13px/1.4 var(--font-sans, Inter,system-ui,sans-serif);text-align:left;letter-spacing:-.018em}
+.ttside{container-type:inline-size;overflow:hidden;border:1px solid var(--border, #e1e2e5);border-radius:var(--radius, 16px);background:var(--card, white);box-shadow:0 12px 30px -20px #111a2630;color:var(--card-foreground, #222325);font:13px/1.4 var(--font-sans, Inter,system-ui,sans-serif);text-align:left;letter-spacing:-.018em}
 .ttside *{box-sizing:border-box}
 .ttside :is(button,input){font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;text-align:left;min-width:0}
 .ttside button,.tsbrand,.tshead,.tstitle,.tstitle label,.tscards button span:last-child{display:flex;gap:9px;align-items:center}

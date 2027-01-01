@@ -83,7 +83,7 @@ const shift: Story = {
   id: "rota",
   name: "Shift swaps",
   group: "Productivity",
-  ink: "#303458",
+  ink: "#29384b",
   accent: "#c9cfff",
   icon: "calendar",
   why: "Check the entire shift against availability and existing coverage before revising a rota.",

@@ -33,7 +33,7 @@ const albums: Mix[] = [
     id: "after",
     title: "After hours",
     subtitle: "Electronic · 61 min",
-    art: "repeating-conic-gradient(from 12deg at 50% 50%,#222045 0 12deg,#d1a5ee 12deg 24deg)",
+    art: "repeating-conic-gradient(from 12deg at 50% 50%,#192536 0 12deg,#9db7e3 12deg 24deg)",
   },
 ];
 export default function Discover({

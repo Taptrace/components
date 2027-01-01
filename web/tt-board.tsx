@@ -183,8 +183,8 @@ export default function Board({
           padding: 13px;
         }
         .ttlanes .job[aria-pressed="true"] {
-          border-color: #5551c4;
-          box-shadow: 0 0 0 2px #635bf622;
+          border-color: #1d5eb8;
+          box-shadow: 0 0 0 2px #1b6ee122;
         }
         .ttlanes .line {
           justify-content: space-between;
@@ -299,7 +299,7 @@ export default function Board({
           return (
             <div className="column" key={stage}>
               <div className="band">
-                <Icon size={16} color={["#777772", "#6552cc", "#257459"][i]} />
+                <Icon size={16} color={["#777772", "#1c62c7", "#257459"][i]} />
                 {stage}
                 <span>{tasks.length}</span>
               </div>
@@ -326,7 +326,7 @@ export default function Board({
                     <span
                       aria-hidden
                       style={{
-                        background: ["#dceae1", "#ffe1c8", "#e2defe"][
+                        background: ["#dceae1", "#ffe1c8", "#d6e3f5"][
                           t.owner.length % 3
                         ],
                       }}

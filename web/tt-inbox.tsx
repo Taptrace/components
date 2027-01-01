@@ -393,7 +393,7 @@ function avatar(m: Message) {
   const [background, color] = [
     ["#f9dac9", "#813c1c"],
     ["#ccede2", "#1b554c"],
-    ["#dfdcff", "#494085"],
+    ["#d3e1f4", "#214983"],
   ][(m.sender.charCodeAt(0) || 0) % 3];
   return (
     <span

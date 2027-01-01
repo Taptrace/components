@@ -14,7 +14,7 @@ const palettes = [
     name: "Dusk",
     sky: "#ebafb0",
     sun: "#ffde96",
-    sea: "#514f86",
+    sea: "#435671",
     far: "#a14053",
     near: "#1e233f",
   },

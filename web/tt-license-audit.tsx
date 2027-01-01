@@ -112,8 +112,8 @@ export default function SeatAudit({
  .saTeam{container-type:inline-size;color:var(--card-foreground,#191b21);background:var(--card,#fff);border:1px solid var(--border,#dddfe4);border-radius:calc(var(--radius,12px) + 8px);width:100%;max-width:790px;margin:auto;overflow:hidden;text-align:left;overflow-wrap:anywhere}
  .saTeam *{box-sizing:border-box}.saTeam .saGrid{display:grid}
  .saTeam .saHead,.saTeam .saBody{padding:clamp(16px,5cqw,30px);display:grid;align-content:start;gap:14px}
- .saTeam .saHead{background:linear-gradient(120deg,#222149,#363268);color:white;position:relative;overflow:hidden;isolation:isolate}
- .saTeam .saHead:after{content:"";position:absolute;right:-60px;bottom:-65px;width:215px;height:215px;border-radius:50%;background:repeating-radial-gradient(circle at 68% 38%,#aba6ff88 0 2px,transparent 3px 9px);z-index:-1}
+ .saTeam .saHead{background:linear-gradient(120deg,#192638,#283a53);color:white;position:relative;overflow:hidden;isolation:isolate}
+ .saTeam .saHead:after{content:"";position:absolute;right:-60px;bottom:-65px;width:215px;height:215px;border-radius:50%;background:repeating-radial-gradient(circle at 68% 38%,#91b2df88 0 2px,transparent 3px 9px);z-index:-1}
  .saTeam .saHead div{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600}
  .saTeam .saHead strong{text-align:left;font-weight:550;font-size:32px;line-height:1.1;letter-spacing:-.04em}
  .saTeam .saHeading{font:inherit;font-size:21px;font-weight:630;text-align:left;margin:0;line-height:1.2;letter-spacing:-.03em}

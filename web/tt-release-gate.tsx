@@ -56,7 +56,7 @@ export default function ReleaseGate({
       heading={
         ["Preflight", "Build paused", "Ready to ship", "Version 18 live"][step]
       }
-      color="#4a3675"
+      color="#2d4262"
     >
       <div className="scene" style={{ alignContent: "center", gap: 7 }}>
         {["Type checks", "Required secrets", "Publish"].map((name, i) => {

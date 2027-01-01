@@ -74,7 +74,7 @@ export default function VinylCue() {
             style={{
               padding: 18,
               borderRadius: 60,
-              background: ["#ffac82", "#8ee1dd", "#d4c7ef"][track],
+              background: ["#ffac82", "#8ee1dd", "#bfcee6"][track],
               fontSize: 21,
             }}
           >

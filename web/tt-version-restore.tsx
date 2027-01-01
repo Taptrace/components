@@ -17,7 +17,7 @@ const txt=(x:number,y:number,label:string,fontSize:number,fill=ink,textAnchor:'s
 const badge=(x:number,y:number,label:string,opacity:number)=>{box(x-44,y-14,88,28,14,ink,opacity);txt(x,y+4,label,12,paper,'middle',opacity)}
 switch(id){
 case "version-restore": {
-seq(2,i=>{const x=43+54*(i?p:1-p);box(x,32,196,136,13,i?'#373479':'#e3835f',i?1-p:1);dot(x+98,97+i*12-28*p,30,i?'#babffb':'#ffe1ad',i?1-p:1);box(x,126,196,42,12,ink,i?1-p:1)})
+seq(2,i=>{const x=43+54*(i?p:1-p);box(x,32,196,136,13,i?'#283e5c':'#e3835f',i?1-p:1);dot(x+98,97+i*12-28*p,30,i?'#acc5e8':'#ffe1ad',i?1-p:1);box(x,126,196,42,12,ink,i?1-p:1)})
 
 break;}
 }

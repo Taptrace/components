@@ -54,20 +54,20 @@ export default function Seat({
           display: grid;
           grid-template-columns: 1.45fr 1fr;
           background: var(--card, white);
-          border: 1px solid var(--border, #dedde6);
+          border: 1px solid var(--border, #dbdee3);
           border-radius: var(--radius, 22px);
           overflow: hidden;
         }
         .ttseat .house {
           background:
-            radial-gradient(ellipse 75% 61% at 50% -10%, #664c95, transparent), #1b1925;
+            radial-gradient(ellipse 75% 61% at 50% -10%, #2d599d, transparent), #1b1925;
           color: #fcfaff;
           text-align: center;
           padding: 28px 16px;
         }
         .ttseat .arch {
           height: 35px;
-          border-top: 3px solid var(--border, #efe9ff);
+          border-top: 3px solid var(--border, #e4edfa);
           border-radius: 50%;
           width: 86%;
           margin: 0 auto 18px;
@@ -75,8 +75,8 @@ export default function Seat({
           letter-spacing: 0.24em;
           text-transform: uppercase;
           font-size: 10px;
-          color: #d6cee9;
-          filter: drop-shadow(0 1px 5px #b492ff);
+          color: #c8d3e3;
+          filter: drop-shadow(0 1px 5px #6ba6ff);
         }
         .ttseat .row {
           display: grid;
@@ -113,33 +113,33 @@ export default function Seat({
         }
         .ttseat .row button:hover:enabled {
           transform: translateY(-2px);
-          background: var(--primary, #534971);
+          background: var(--primary, #415065);
         }
         .ttseat .row button:disabled {
           cursor: default;opacity:1;
         }
         .ttseat .row button.blocked {
           background: var(--primary, #262331);
-          color: var(--primary-foreground, #b6afc6);
+          color: var(--primary-foreground, #aab3c1);
           text-decoration: line-through;
           border-color: transparent;
           box-shadow: none;
         }
         .ttseat .row button.selected:enabled,
         .ttseat .row button.selected {
-          background: var(--muted, #d4c1ff);
-          color: var(--foreground, #1e1637);
+          background: var(--muted, #b5ccef);
+          color: var(--foreground, #111c2b);
           font-weight: 700;
-          box-shadow: inset 0 -4px #a789e2;
+          box-shadow: inset 0 -4px #7b9aca;
         }
         .ttseat .tier {
           margin: 18px 0 7px;
           font-size: 12px;
-          color: #cec8de;
+          color: #c3ccd9;
         }
         .ttseat .key {
           font-size: 12px;
-          color: #cbc5da;
+          color: #c1c9d5;
           margin-top: 20px;
           display: flex;
           justify-content: center;
@@ -158,7 +158,7 @@ export default function Seat({
           letter-spacing: -1.7px;
         }
         .ttseat .info small {
-          color: var(--muted-foreground, #655e78);
+          color: var(--muted-foreground, #596271);
           font-size: 13px;
         }
         .ttseat .info b {
@@ -175,7 +175,7 @@ export default function Seat({
           align-items: center;
           gap: 5px;
           font-size: 13px;
-          color: var(--foreground, #564097);
+          color: var(--foreground, #1a4d99);
           margin-bottom: 7px;
         }
         .ttseat .info button {
@@ -188,12 +188,12 @@ export default function Seat({
           padding: 10px;
         }
         .ttseat .info button:disabled {
-          background: var(--muted, #edeaf3);
+          background: var(--muted, #e8ecf1);
           color: var(--muted-foreground, #625d6c);
           cursor: default;opacity:1;
         }
         .ttseat .info button.link {
-          color: var(--foreground, #40355b);
+          color: var(--foreground, #2f3c50);
           background: transparent;
           text-decoration: underline;
         }
@@ -281,7 +281,7 @@ export default function Seat({
               <s aria-hidden>AA</s> Taken
             </span>
             <span>
-              <i style={{ color: "#d4c1ff" }}>●</i> Selected
+              <i style={{ color: "#b5ccef" }}>●</i> Selected
             </span>
           </div>
         </div>

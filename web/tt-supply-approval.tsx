@@ -83,8 +83,8 @@ const supply: Story = {
   id: "supply",
   name: "Backorder desk",
   group: "Commerce",
-  ink: "#352d4b",
-  accent: "#e6cfff",
+  ink: "#283242",
+  accent: "#c8d9f6",
   icon: "grid",
   why: "Make a substitution a deliberate choice with a visible price difference.",
   init: {

@@ -83,7 +83,7 @@ const studio: Story = {
   id: "studio",
   name: "Client projects",
   group: "Productivity",
-  ink: "#482344",
+  ink: "#233148",
   accent: "#ffbddd",
   icon: "sheets",
   why: "Keep approved work separate from a new request and show the cost of reopening scope.",

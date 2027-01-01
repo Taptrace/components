@@ -54,7 +54,7 @@ export default function Revenue() {
     valid = true,
     result = "Day " + (i + 1) + " · " + values[i] + " EUR";
   return (
-    <Frame brand="Market" title="Daily revenue" accent="#4733a1">
+    <Frame brand="Market" title="Daily revenue" accent="#11448f">
       {done ? (
         <Done
           title="Reading pinned"
@@ -340,7 +340,7 @@ const styles = `.ttx {
 .ttx .album i {
   background:
     radial-gradient(circle at 70% 22%, #ffb34e, transparent 34%),
-    linear-gradient(135deg, #b84631, #231931 72%);
+    linear-gradient(135deg, #b84631, #161e2b 72%);
 }
 .ttx .album i {
   height: 44px;
@@ -541,7 +541,7 @@ const styles = `.ttx {
   background:
     linear-gradient(135deg, #fff8, transparent),
     color-mix(in srgb, var(--tone) 12%, white);
-  border: 1px solid #12132c0a;
+  border: 1px solid #0e16210a;
 }
 .ttx .ttticket,
 .ttx .ttprint {
@@ -750,7 +750,7 @@ const styles = `.ttx {
   z-index: -1;
 }
 .ttx .breathe40 {
-  background: linear-gradient(135deg, #e2edf9, #e7dff8);
+  background: linear-gradient(135deg, #e2edf9, #dae4f2);
   min-height: 270px;
 }
 .ttx .breathe40 i {
@@ -758,7 +758,7 @@ const styles = `.ttx {
   width: 164px;
   height: 164px;
   border-radius: 100%;
-  background: radial-gradient(circle at 36% 22%, white, #c8c0ff 62%, #8d8ae5);
+  background: radial-gradient(circle at 36% 22%, white, #b1c9eb 62%, #7596c3);
   box-shadow:
     0 0 0 16px #ffffff42,
     0 0 0 32px #ffffff27;
@@ -767,7 +767,7 @@ const styles = `.ttx {
 }
 .ttx .breathe40 b {
   font: italic 28px Georgia;
-  color: var(--foreground, #251864);
+  color: var(--foreground, #112646);
 }
 .ttx .shelf40 {
   grid-template-columns: repeat(5, 1fr);

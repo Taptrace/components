@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState,useRef,type ReactNode} from 'react'
 
-const entries:Record<string,string[]> = {"ticket-stamp":["Pass validation","Admit one","Pass used","Scan pass","New pass","","","#5245d9"]}
+const entries:Record<string,string[]> = {"ticket-stamp":["Pass validation","Admit one","Pass used","Scan pass","New pass","","","#165aba"]}
 function paint(id:string,p:number,accent:string,denied:boolean){
 const ink='#172037',muted='#566278',paper='#ffffff',soft='#dfe5ef'
 const nodes:ReactNode[]=[]

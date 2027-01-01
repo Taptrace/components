@@ -171,7 +171,7 @@ export default function Calendar({
   );
 }
 const styles = `
-.ttweek{container-type:inline-size;background:var(--card, white);color:var(--card-foreground, #202123);font:13px/1.4 var(--font-sans, Inter,system-ui,sans-serif);letter-spacing:-.02em;border:1px solid var(--border, #e5e6e9);border-radius:var(--radius, 18px);padding:clamp(12px,2vw,23px);box-shadow:0 12px 30px -19px #15173028;text-align:left}
+.ttweek{container-type:inline-size;background:var(--card, white);color:var(--card-foreground, #202123);font:13px/1.4 var(--font-sans, Inter,system-ui,sans-serif);letter-spacing:-.02em;border:1px solid var(--border, #e5e6e9);border-radius:var(--radius, 18px);padding:clamp(12px,2vw,23px);box-shadow:0 12px 30px -19px #111a2628;text-align:left}
 .ttweek *{box-sizing:border-box}
 .ttweek :is(button,input){display:block;text-align:center;font:inherit;letter-spacing:inherit;color:inherit;padding:0;margin:0;cursor:pointer;background:transparent;border:none}
 .ttweek button:hover{background:var(--muted, #f5f6f9)}
@@ -188,7 +188,7 @@ const styles = `
 .ttweek .twslot[data-day=true]{background:var(--muted, #fafaff)}
 .ttweek .twslot[aria-pressed=true]{box-shadow:inset 0 0 0 1.5px #4663e6;border-radius:var(--radius, 7px);background:var(--muted, #eef2ff);font-size:17px}
 .ttweek button.twslot{display:block}.twslot span{margin:2px;display:block;line-height:36px;font-weight:550;font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;letter-spacing:-.02em;text-align:left;padding:0 6px;border-radius:5px;border-left:2px solid}
-.ttweek .tone0{background:var(--muted, #fff0d9);color:var(--muted-foreground, #905409)}.ttweek .tone1{background:var(--muted, #e1f4ed);color:var(--muted-foreground, #14735b)}.ttweek .tone2{background:var(--muted, #ebe8fe);color:var(--muted-foreground, #6143af)}.ttweek .tone3{background:var(--muted, #e2efff);color:var(--muted-foreground, #275897)}
+.ttweek .tone0{background:var(--muted, #fff0d9);color:var(--muted-foreground, #905409)}.ttweek .tone1{background:var(--muted, #e1f4ed);color:var(--muted-foreground, #14735b)}.ttweek .tone2{background:var(--muted, #e2ebf8);color:var(--muted-foreground, #1554b2)}.ttweek .tone3{background:var(--muted, #e2efff);color:var(--muted-foreground, #275897)}
 .ttweek form{border-top:1px solid var(--border, #efeff2);padding-top:18px;flex-wrap:wrap}
 .ttweek form b{font-weight:540;margin-right:auto}
 .ttweek form input,.ttweek form span{width:min(175px,50%);padding:9px 10px;border:1px solid var(--border, #e6e7ea);border-radius:var(--radius, 9px);cursor:text;overflow-wrap:anywhere}

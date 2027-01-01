@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState,useRef,type ReactNode} from 'react'
 
-const entries:Record<string,string[]> = {"citation-peek":["Source peek","1 linked reference","Source open","Show source","Close","","","#5245d9"]}
+const entries:Record<string,string[]> = {"citation-peek":["Source peek","1 linked reference","Source open","Show source","Close","","","#165aba"]}
 function paint(id:string,p:number,accent:string,denied:boolean){
 const ink='#172037',muted='#566278',paper='#ffffff',soft='#dfe5ef'
 const nodes:ReactNode[]=[]

@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState,useRef,type ReactNode} from 'react'
 
-const entries:Record<string,string[]> = {"contrast-pair":["Contrast switch","Light lettering · 1.5 to 1","Dark lettering · 12.4 to 1","Increase contrast","Compare","","","#5245d9"]}
+const entries:Record<string,string[]> = {"contrast-pair":["Contrast switch","Light lettering · 1.5 to 1","Dark lettering · 12.4 to 1","Increase contrast","Compare","","","#165aba"]}
 function paint(id:string,p:number,accent:string,denied:boolean){
 const ink='#172037',muted='#566278',paper='#ffffff',soft='#dfe5ef'
 const nodes:ReactNode[]=[]

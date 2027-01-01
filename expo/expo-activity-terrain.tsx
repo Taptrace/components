@@ -1,7 +1,7 @@
 import {useEffect,useState,useRef,type ReactNode} from 'react'
 import {View,Text,Pressable,AccessibilityInfo,useColorScheme} from 'react-native'
 import Svg,{Path,Rect,Circle,Text as Label} from 'react-native-svg'
-const entries:Record<string,string[]> = {"activity-terrain":["Activity terrain","This week · 184 edits","Last week · 132 edits","Last week","This week","","","#5245d9"]}
+const entries:Record<string,string[]> = {"activity-terrain":["Activity terrain","This week · 184 edits","Last week · 132 edits","Last week","This week","","","#165aba"]}
 function paint(id:string,p:number,accent:string,denied:boolean){
 const ink='#172037',muted='#566278',paper='#ffffff',soft='#dfe5ef'
 const nodes:ReactNode[]=[]
